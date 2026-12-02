@@ -2,7 +2,7 @@
   $$\color{#ab6c77}{\text{WIP}}$$
 </p>
 <p align="center">
-    <img src="PrisonTWD">
+    <img src="PrisonTWD.jpg">
 </p>
 
 <p align="center">
